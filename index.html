@@ -4,12 +4,11 @@
     <title>Event Website</title>
      <link rel="stylesheet" href="style.css">
 </head>
- <body>
      <!--logo  -->
     <header>
         <a href="/">
         <h1>Welcome to Moringacon 2026</h1>
-        <p>The Ultimate Technology and Programing Conference</p>
+        <p id="header-p">The Ultimate Technology and Programing Conference</p>
         </a>
     </header>
 <!-- navigation -->
@@ -98,23 +97,24 @@
         </ul>
        </section>
        <!-- contact us -->
-        <section id="contact">
+          <section id="contact">
             <h2>contact us</h2>
             <!-- contact form -->
              <form>
                 <label for="full-name">Name:</label><br>
-                <input type="text" id="full-name"
-                name="full-name"/><br><br>
+                <input type="text" id="full-name" name="full-name" autocomplete="name"/><br><br>
 
                 <!-- email input -->
                  <label for="email">Email:</label><br>
-                 <input type="email" id="email" name="Email"/><br><br>
+                 <input type="email" id="email" name="email" autocomplete="email"/><br><br>
 
                  <!-- message input -->
                   <label for="message">Message:</label><br>
                  <textarea name="message" id="message" rows="5"></textarea><br><br>
-                 <button type="submit">Send</button>
+                 <button type="submit" id="submit-button">Send</button>
+
              </form>
-        </section>
- </body>
-</html>
+           </section>
+         <script src="code.js"defer></script>
+        </body>
+        </html>
